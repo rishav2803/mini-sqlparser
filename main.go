@@ -9,7 +9,7 @@ import (
 )
 
 func main() {
-	input := "SELECT id,username,password, FROM users WHERE (id = 10 AND username = rishav) OR (password = thapliyal) ORDER BY id DESC LIMIT 5;"
+	input := "SELECT id,username,password, FROM users ORDER BY id DESC , username ASC LIMIT 5;"
 
 	lex := &token.Lexer{
 		Input: input,

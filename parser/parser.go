@@ -84,7 +84,7 @@ func (p *Parser) ParseLimitClause() *ast.Const {
 }
 
 func (p *Parser) ParseSortClause() *ast.SortBy {
-	var sort_by *ast.SortBy = &ast.SortBy{}
+	sort_by := &ast.SortBy{}
 	if p.CurTok.Type != token.IDENT {
 		return nil
 	}
